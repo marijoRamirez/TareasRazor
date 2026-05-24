@@ -1,0 +1,27 @@
+﻿@page
+@model TareasRazor.Pages.programa4Model
+@{
+    ViewData["Title"] = "Arreglos Aleatorios";
+}
+
+<h2>Programa 4: Arreglo Aleatorio y Estadísticas</h2>
+
+<div class="mt-3">
+    <h5>Arreglo Original:</h5>
+    <p>@string.Join(", ", Model.Numeros)</p>
+</div>
+
+<div class="mt-3">
+    <h5>Resultados:</h5>
+    <ul>
+        <li><strong>Suma:</strong> @Model.Suma</li>
+        <li><strong>Promedio (Media):</strong> @Model.Promedio.ToString("0.00")</li>
+        <li><strong>Moda(s):</strong> @string.Join(" y ", Model.Modas)</li>
+        <li><strong>Mediana:</strong> @Model.Mediana.ToString("0.00")</li>
+    </ul>
+</div>
+
+<div class="mt-3">
+    <h5>Arreglo Ordenado (para referencia de la mediana):</h5>
+    <p>@string.Join(", ", Model.NumerosOrdenados)</p>
+</div>

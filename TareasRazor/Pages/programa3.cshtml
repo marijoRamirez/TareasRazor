@@ -1,0 +1,26 @@
+﻿@page
+@model TareasRazor.Pages.programa3Model
+@{
+    ViewData["Title"] = "Teorema del Binomio";
+}
+
+<h2>Programa 3: Evaluación de Expresión</h2>
+<p>Evalúa: $(ax+by)^n$</p>
+
+<form method="post">
+    <div class="row">
+        <div class="col"><label>a:</label><input type="number" step="0.1" name="A" class="form-control" required /></div>
+        <div class="col"><label>x:</label><input type="number" step="0.1" name="X" class="form-control" required /></div>
+        <div class="col"><label>b:</label><input type="number" step="0.1" name="B" class="form-control" required /></div>
+        <div class="col"><label>y:</label><input type="number" step="0.1" name="Y" class="form-control" required /></div>
+        <div class="col"><label>n:</label><input type="number" name="N" class="form-control" required min="0" /></div>
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Calcular</button>
+</form>
+
+@if (Model.Mostrado)
+{
+    <div class="mt-4">
+        <h4>Resultado Final: @Model.Resultado</h4>
+    </div>
+}

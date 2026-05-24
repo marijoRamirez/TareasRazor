@@ -1,0 +1,34 @@
+﻿@page
+@model TareasRazor.Pages.programa2Model
+@{
+    ViewData["Title"] = "Cifrado César";
+}
+
+<h2>Programa 2: Cifrado y Descifrado César</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label>Mensaje:</label>
+        <input type="text" name="Mensaje" class="form-control" required style="text-transform:uppercase" />
+    </div>
+    <div class="form-group mt-2">
+        <label>Valor de n (Desplazamiento):</label>
+        <input type="number" name="N" class="form-control" required min="1" />
+    </div>
+    <div class="form-group mt-2">
+        <label>Acción:</label>
+        <select name="Accion" class="form-control">
+            <option value="cifrar">Cifrar</option>
+            <option value="descifrar">Descifrar</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Procesar</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Resultado))
+{
+    <div class="mt-4 alert alert-info">
+        <h4>Resultado:</h4>
+        <p>@Model.Resultado</p>
+    </div>
+}
